@@ -1,6 +1,5 @@
 # 💫 About Me:
-Hey I'm Izzatifq 👋<br><br>I’m a Mathematics and Data Science graduate with an interest in data and web development.<br>My background is mainly in mathematics, data analysis, and data science, and I’m currently exploring Front-End Development as I expand my technical skills. I enjoy learning by building projects, experimenting with new technologies, and putting what I learn into practice<br>Currently working with:<br><br>- 📊 Data: Python, SQL, Excel, RStudio<br>- 💻 Front-End: HTML, CSS, JavaScript<br><br>I’m open to learning, collaboration, and new opportunities in Data Analytics, Data Science, and Front-End Development.
-
+Hey I'm Izzatifq 👋<br><br>I’m a Mathematics and Data Science graduate with an interest in data and web development.<br>My background is mainly in mathematics, data analysis, and data science, and I’m currently exploring Front-End Development as I expand my technical skills. I enjoy learning by building projects, experimenting with new technologies, and putting what I learn into practice. I’m open to learning, collaboration, and new opportunities in Data Analytics, Data Science, and Front-End Development.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@izzatifq_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/izzati-fulqi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:izzatifulqi.mail@gmail.com) 
